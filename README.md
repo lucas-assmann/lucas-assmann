@@ -41,8 +41,8 @@
 <div align="center">
 <img 
   height="172"
-  src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api?username=lucas-assmann&custom_title=Lucas%20Assmann%20GitHub%20Stats&show_icons=true&theme=github_dark&count_private=true&include_all_commits=true&rank_icon=github"
-/>  <img height="172" src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api/top-langs/?username=lucas-assmann&layout=donut&theme=github_dark&count_private=true">
+  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lucas-assmann&theme=github_dark"
+/>  <img height="172" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=lucas-assmann&theme=github_dark">
   <img align="center" alt="Top Language" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lucas-assmann&theme=github_dark"/>
 </div>
 
